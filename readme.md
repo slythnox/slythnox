@@ -1,68 +1,52 @@
-<div align="center">
+<sub><code>SLYTHNOX // BACKEND · LLM · SYSTEMS</code></sub>
 
-<img src="https://github.com/slythnox/image-hosting/blob/main/gslythnox.png?raw=true" width="100%" alt="image">
+## I build backend systems, LLM pipelines, and zero-bloat software from scratch.
 
-<br>
-
-<img src="https://readme-typing-svg.herokuapp.com/?font=Fira+Code&size=22&pause=1200&color=C6FF4D&center=true&vCenter=true&width=800&lines=SLYTHNOX;BUILDING+BACKEND+SYSTEMS;LLM+INTEGRATION+%26+AUTOMATION" />
-
-</div>
-
----
-## CAPABILITIES
-
-<div align="center">
-
-![JavaScript](https://img.shields.io/badge/JAVASCRIPT-000000?style=for-the-badge\&logo=javascript)
-![TypeScript](https://img.shields.io/badge/TYPESCRIPT-000000?style=for-the-badge\&logo=typescript)
-![NodeJS](https://img.shields.io/badge/NODEJS-000000?style=for-the-badge\&logo=node.js)
-![Express](https://img.shields.io/badge/EXPRESS-000000?style=for-the-badge\&logo=express)
-
-<br>
-
-![MySQL](https://img.shields.io/badge/MYSQL-000000?style=for-the-badge\&logo=mysql)
-![SQLite](https://img.shields.io/badge/SQLITE-000000?style=for-the-badge\&logo=sqlite)
-![Supabase](https://img.shields.io/badge/SUPABASE-000000?style=for-the-badge\&logo=supabase)
-
-<br>
-
-![Git](https://img.shields.io/badge/GIT-000000?style=for-the-badge\&logo=git)
-![GitHub](https://img.shields.io/badge/GITHUB-000000?style=for-the-badge\&logo=github)
-![Figma](https://img.shields.io/badge/FIGMA-000000?style=for-the-badge\&logo=figma)
-
-</div>
+Working mostly in  **Node.js**, **TypeScript** since 2021.  
+<a href="https://discord.com/users/747321055319949312"><kbd>Discord</kbd></a>&nbsp;&nbsp;<a href="https://github.com/slythnox?tab=repositories"><kbd>Repositories</kbd></a>
 
 ---
 
-## LIVE TELEMETRY
+<table width="100%">
+  <tr>
+    <td colspan="2">
+      <kbd>BUILDING NOW</kbd>&nbsp;&nbsp;<code>v1.0.7</code><br/><br/>
+      <strong><a href="https://github.com/slythnox/Abyss">Abyss</a></strong> — Native, serverless Android music player built with Kotlin, Jetpack Compose, Media3, and Room.<br/><br/>
+      <details>
+        <summary>Architecture &amp; scope</summary>
+        <br/>
+        • Clean MVI + decoupled stream pipeline with zero analytics or tracking<br/>
+        • Background playback, synced lyrics, offline downloads, custom widgets, public playlist imports<br/>
+        • <code>26</code> commits · <code>2</code> releases · <code>26</code> APK downloads · <code>6</code> stars
+      </details>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <kbd>BUILT</kbd>&nbsp;&nbsp;<a href="https://thearcade-uwu.vercel.app/"><code>Live ↗</code></a><br/><br/>
+      <strong><a href="https://github.com/slythnox/Arcade_">ARCADE_</a></strong> — Zero-dependency retro arcade &amp; 2D game engine in pure TypeScript.<br/><br/>
+      <details>
+        <summary>Under the hood</summary>
+        <br/>
+        • <code>60</code> deterministic game cartridges<br/>
+        • Pixel-quantized HTML5 Canvas renderer<br/>
+        • Procedural Web Audio sound synthesis
+      </details>
+    </td>
+    <td width="50%" valign="top">
+      <kbd>BUILT</kbd>&nbsp;&nbsp;<a href="https://onyx-tools.vercel.app"><code>Live ↗</code></a><br/><br/>
+      <strong><a href="https://github.com/slythnox/Onyx-Tools">Onyx</a></strong> — Client-side developer workspace for mockups, vector icons, and WebGL shaders.<br/><br/>
+      <details>
+        <summary>Under the hood</summary>
+        <br/>
+        • React 18, TypeScript, Three.js &amp; OGL shaders<br/>
+        • High-DPI DOM/ZIP exports in-browser<br/>
+        • Zero backend calls or accounts required
+      </details>
+    </td>
+  </tr>
+</table>
 
-<div align="center">
+<br/>
 
-<img height="180" src="https://github-readme-streak-stats.herokuapp.com?user=slythnox&theme=transparent&hide_border=true"/>
-
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=slythnox&show_icons=true&hide_border=true&bg_color=00000000"/>
-
-</div>
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=slythnox&bg_color=00000000&hide_border=true&line=C6FF4D&color=ffffff&point=C6FF4D&area=true"/>
-
-</div>
-
----
-
-## Connect
-
-<div align="center">
-<a href="https://discord.com/users/747321055319949312">
-<img src="https://img.shields.io/badge/DISCORD-CONNECT-C6FF4D?style=for-the-badge">
-</a>
-
-</div>
-
----
-
-<img src="https://visitor-badge.laobi.icu/badge?page_id=slythnox.slythnox" />
-
-</div>
+<img src="./stats.svg" width="100%" alt="slythnox real telemetry" />
