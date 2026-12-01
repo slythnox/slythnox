@@ -1,9 +1,9 @@
 <sub><code>SLYTHNOX // BACKEND · LLM · SYSTEMS</code></sub>
 
-## slythnox
-I build backend systems, LLM pipelines, and zero-bloat software from scratch.
+# slythnox
+I build backend systems, LLM pipelines, and zero-bloat software from scratch. I build backend systems, LLM pipelines, and zero-bloat software from scratch.
 
-Working mostly in  **Node.js**, **TypeScript** since 2021.  
+Working mostly in **TypeScript**, **Node.js**, and **Kotlin** since 2021.  
 <a href="https://discord.com/users/747321055319949312"><kbd>Discord</kbd></a>&nbsp;&nbsp;<a href="https://github.com/slythnox?tab=repositories"><kbd>Repositories</kbd></a>
 
 ---
@@ -50,4 +50,4 @@ Working mostly in  **Node.js**, **TypeScript** since 2021.
 
 <br/>
 
-<img src="./stats.svg" width="100%" alt="slythnox real telemetry" />
+<img src="./stats.svg" width="100%" alt="slythnox overall GitHub stats" />
