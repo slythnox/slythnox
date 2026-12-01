@@ -1,5 +1,7 @@
 <sub><code>SLYTHNOX // BACKEND · LLM · SYSTEMS</code></sub>
 
+## slythnox
+
 ## I build backend systems, LLM pipelines, and zero-bloat software from scratch.
 
 Working mostly in  **Node.js**, **TypeScript** since 2021.  
