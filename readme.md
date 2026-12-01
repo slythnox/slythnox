@@ -3,7 +3,7 @@
 # slythnox
 I build backend systems, LLM pipelines, and zero-bloat software from scratch. I build backend systems, LLM pipelines, and zero-bloat software from scratch.
 
-Working mostly in **TypeScript**, **Node.js**, and **Kotlin** since 2021.  
+Working mostly in **TypeScript**, **Node.js** since 2021.  
 <a href="https://discord.com/users/747321055319949312"><kbd>Discord</kbd></a>&nbsp;&nbsp;<a href="https://github.com/slythnox?tab=repositories"><kbd>Repositories</kbd></a>
 
 ---
