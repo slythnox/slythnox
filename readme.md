@@ -1,5 +1,3 @@
-<sub><code>SLYTHNOX // BACKEND · LLM · SYSTEMS</code></sub>
-
 # slythnox
 I build backend systems, LLM pipelines, and zero-bloat software from scratch. I build backend systems, LLM pipelines, and zero-bloat software from scratch.
 
@@ -18,7 +16,7 @@ Working mostly in **TypeScript**, **Node.js** since 2021.
         <br/>
         • Clean MVI + decoupled stream pipeline with zero analytics or tracking<br/>
         • Background playback, synced lyrics, offline downloads, custom widgets, public playlist imports<br/>
-        • <code>26</code> commits · <code>2</code> releases · <code>26</code> APK downloads · <code>6</code> stars
+        • <code>29</code> commits · <code>2</code> releases · <code>7</code> APK downloads · <code>8</code> stars
       </details>
     </td>
   </tr>
